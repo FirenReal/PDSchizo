@@ -1,7 +1,4 @@
--- RSWA Cold War | Enemy ESP con silueta y contorno claro
--- Revision 2026-11-13. No probado dentro del juego.
--- Solo bandos opuestos identificables; no contiene evasion de anticheat.
--- Usa interfaces y Highlight nativos, sin Drawing ni librerias externas.
+
 
 local Players=game:GetService("Players")
 local RunService=game:GetService("RunService")
