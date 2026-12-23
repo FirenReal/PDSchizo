@@ -1,9 +1,4 @@
--- RSWA Project Delta | siluetas, ficha observada y tercera persona
--- Camara v2 y perfil sin inventario. Revision 2026-11-01.
--- No probado en juego. Sin garantia contra baneos.
--- La ficha solo muestra datos replicados; no verifica si alguien es administrador.
--- El aimbot NO cambia a otro objetivo al morir el seleccionado.
--- Compatibilidad: modelos replicados con Humanoid + Head (R6/R15/custom).
+
 
 local Players = game:GetService("Players")
 local Workspace = game:GetService("Workspace")
